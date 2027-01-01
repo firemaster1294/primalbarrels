@@ -1,0 +1,26 @@
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/firemaster1294/PrimalBarrels/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="Primal Barrels"
+authors="IceMaster1294"
+credits="Special thanks goes to Tfarecnim and the Metal Barrels mod"
+description='''
+Adds reduced capacity barrels
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

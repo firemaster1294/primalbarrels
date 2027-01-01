@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " p ",
+    "pbp",
+    " p "
+  ],
+  "key": {
+    "p": "#minecraft:planks",
+    "b": "primalbarrels:developed_primal_barrel"
+  },
+  "result": {
+    "id": "minecraft:barrel",
+    "count": 1
+  }
+}

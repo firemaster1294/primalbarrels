@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " s ",
+    "sbs",
+    " s "
+  ],
+  "key": {
+    "s": "#minecraft:wooden_slabs",
+    "b": "primalbarrels:advanced_primal_barrel"
+  },
+  "result": {
+    "id": "primalbarrels:developed_primal_barrel",
+    "count": 1
+  }
+}
